@@ -365,16 +365,16 @@ async def modify_doc_text(
     user_google_email: str,
     document_id: str,
     start_index: int,
-    end_index: int = None,
-    text: str = None,
-    bold: bool = None,
-    italic: bool = None,
-    underline: bool = None,
-    font_size: int = None,
-    font_family: str = None,
-    text_color: str = None,
-    background_color: str = None,
-    link_url: str = None,
+    end_index: int | None = None,
+    text: str | None = None,
+    bold: bool | None = None,
+    italic: bool | None = None,
+    underline: bool | None = None,
+    font_size: int | None = None,
+    font_family: str | None = None,
+    text_color: str | None = None,
+    background_color: str | None = None,
+    link_url: str | None = None,
 ) -> str:
     """
     Modifies text in a Google Doc - can insert/replace text and/or apply formatting in a single operation.
@@ -605,10 +605,10 @@ async def insert_doc_elements(
     document_id: str,
     element_type: str,
     index: int,
-    rows: int = None,
-    columns: int = None,
-    list_type: str = None,
-    text: str = None,
+    rows: int | None = None,
+    columns: int | None = None,
+    list_type: str | None = None,
+    text: str | None = None,
 ) -> str:
     """
     Inserts structural elements like tables, lists, or page breaks into a Google Doc.
@@ -1204,8 +1204,8 @@ async def export_doc_to_pdf(
     service: Any,
     user_google_email: str,
     document_id: str,
-    pdf_filename: str = None,
-    folder_id: str = None,
+    pdf_filename: str | None = None,
+    folder_id: str | None = None,
 ) -> str:
     """
     Exports a Google Doc to PDF format and saves it to Google Drive.
@@ -1361,16 +1361,16 @@ async def update_paragraph_style(
     document_id: str,
     start_index: int,
     end_index: int,
-    heading_level: int = None,
-    alignment: str = None,
-    line_spacing: float = None,
-    indent_first_line: float = None,
-    indent_start: float = None,
-    indent_end: float = None,
-    space_above: float = None,
-    space_below: float = None,
-    list_type: str = None,
-    list_nesting_level: int = None,
+    heading_level: int | None = None,
+    alignment: str | None = None,
+    line_spacing: float | None = None,
+    indent_first_line: float | None = None,
+    indent_start: float | None = None,
+    indent_end: float | None = None,
+    space_above: float | None = None,
+    space_below: float | None = None,
+    list_type: str | None = None,
+    list_nesting_level: int | None = None,
 ) -> str:
     """
     Apply paragraph-level formatting, heading styles, and/or list formatting to a range in a Google Doc.
